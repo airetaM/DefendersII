@@ -1,0 +1,13 @@
+track1: dark
+	Filename: dark
+	Extension: aud
+
+track2: quake
+	Filename: quake
+	Extension: aud
+
+track3: sixdegrees
+	Filename: sixdegrees
+	Extension: aud
+
+wins: wins

@@ -1,0 +1,1379 @@
+^Palettes:
+	PaletteFromRGBA@invgreen:
+		Name: invgreen
+		R: 0
+		G: 128
+		B: 0
+		A: 128
+
+grass:
+	Inherits@1: ^SpriteActor
+	RenderSprites:
+		Image: grass
+	WithSpriteBody:
+	Building:
+		Footprint: _
+		Dimensions: 1,1
+	AlwaysVisible:
+	Interactable:
+	ScriptTriggers:
+	MapEditorData:
+		Categories: System
+	Health:
+		HP: 100000
+	HitShape:
+		
+e7.mission:
+	Inherits@Tanya: E7
+	Armament@PRIMARY:
+		Weapon: TanyaMissionWeapon
+		LocalOffset: 0,0,0, 0,0,0
+	RevealsShroud:
+		Range: 7c0
+	RenderSprites:
+		Image: E7
+	-Buildable:
+VOLK:
+	Inherits: GNRL
+	Inherits@COMMANDOSKULL: ^CommandoSkull
+	Valued:
+		Cost: 3000
+	Tooltip:
+		Name: Volkov
+	Health:
+		HP: 10000
+	Armor:
+		Type: None
+	RevealsShroud:
+		Range: 7c0
+	Demolition:
+	Mobile:
+		Voice: Action
+	AttackFrontal:
+		Voice: Action
+		FacingTolerance: 0
+	AttackMove:
+		Voice: Action
+	Passenger:
+		Voice: Action
+	Guard:
+		Voice: Action
+	Voiced:
+		VoiceSet: GenericVoice
+	Armament:
+		Weapon: VolkovWeapon
+	RenderSprites:
+		Image: GNRL
+		
+bigmgg:
+	Inherits@7: MGG
+	RenderSprites:
+		Image: mgg
+	CreatesShroud:
+		Range: 49c0
+	-Buildable:
+		
+GTEK:
+	Inherits: ATEK
+	Tooltip:
+		Name: German Tech Center
+	RenderSprites:
+		Image: gtek
+	-Buildable:
+		
+Td03:
+	Inherits@7: T03
+	RenderSprites:
+		Image: td03
+		Palette: player
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+	MustBeDestroyed:
+		RequiredForShortGame: true
+		
+Td10:
+	Inherits@7: T10
+	RenderSprites:
+		Image: td10
+		Palette: player
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+		
+Td11:
+	Inherits@7: T11
+	RenderSprites:
+		Image: td11
+		Palette: player
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+		
+Td12:
+	Inherits@7: T12
+	RenderSprites:
+		Image: td12
+		Palette: player
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+		
+Td13:
+	Inherits@7: T13
+	RenderSprites:
+		Image: td13
+		Palette: player
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+		
+Td14:
+	Inherits@7: T14
+	RenderSprites:
+		Image: td14
+		Palette: player
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+		
+Td15:
+	Inherits@7: T15
+	RenderSprites:
+		Image: td15
+		Palette: player
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+		
+Td17:
+	Inherits@7: T17
+	RenderSprites:
+		Image: td17
+		Palette: player
+	Building:
+		Footprint: xx xx
+		Dimensions: 2,2
+
+Tdd03:
+	Inherits@7: T03
+	Inherits@2: ^2x2Shape
+	RenderSprites:
+		Image: tdd03
+		Palette: player
+	Building:
+		Footprint: xx xx xx
+		Dimensions: 2,3
+
+Tdd10:
+	Inherits@7: T10
+	Inherits@2: ^2x2Shape
+	RenderSprites:
+		Image: tdd10
+		Palette: player
+	Building:
+		Footprint: xx xx xx
+		Dimensions: 2,3
+
+Tdd11:
+	Inherits@7: T11
+	Inherits@2: ^2x2Shape
+	RenderSprites:
+		Image: tdd11
+		Palette: player
+	Building:
+		Footprint: xx xx xx
+		Dimensions: 2,3
+
+Tdd12:
+	Inherits@7: T12
+	Inherits@2: ^2x2Shape
+	RenderSprites:
+		Image: tdd12
+		Palette: player
+	Building:
+		Footprint: xx xx xx
+		Dimensions: 2,3
+
+Tdd13:
+	Inherits@7: T13
+	Inherits@2: ^2x2Shape
+	RenderSprites:
+		Image: tdd13
+		Palette: player
+	Building:
+		Footprint: xx xx xx
+		Dimensions: 2,3
+
+Tdd14:
+	Inherits@7: T14
+	Inherits@2: ^2x2Shape
+	RenderSprites:
+		Image: tdd14
+		Palette: player
+	Building:
+		Footprint: xx xx xx
+		Dimensions: 2,3
+
+Tdd15:
+	Inherits@7: T15
+	Inherits@2: ^2x2Shape
+	RenderSprites:
+		Image: tdd15
+		Palette: player
+	Building:
+		Footprint: xx xx xx
+		Dimensions: 2,3
+
+Tdd17:
+	Inherits@7: T17
+	Inherits@2: ^2x2Shape
+	RenderSprites:
+		Image: tdd17
+		Palette: player
+	Building:
+		Footprint: xx xx xx
+		Dimensions: 2,3
+
+Tddd03:
+	Inherits@7: T03
+	Inherits@2: ^3x2Shape
+	RenderSprites:
+		Image: tddd03
+		Palette: player
+	Building:
+		Footprint: xxx xxx xxx
+		Dimensions: 3,3
+		LocalCenterOffset: 0,-512,0
+		
+Tddd10:
+	Inherits@7: T10
+	Inherits@2: ^3x2Shape
+	RenderSprites:
+		Image: tddd10
+		Palette: player
+	Building:
+		Footprint: xxx xxx xxx
+		Dimensions: 3,3
+		LocalCenterOffset: 0,-512,0
+		
+Tddd11:
+	Inherits@7: T11
+	Inherits@2: ^3x2Shape
+	RenderSprites:
+		Image: tddd11
+		Palette: player
+	Building:
+		Footprint: xxx xxx xxx
+		Dimensions: 3,3
+		LocalCenterOffset: 0,-512,0
+		
+Tddd12:
+	Inherits@7: T12
+	Inherits@2: ^3x2Shape
+	RenderSprites:
+		Image: tddd12
+		Palette: player
+	Building:
+		Footprint: xxx xxx xxx
+		Dimensions: 3,3
+		LocalCenterOffset: 0,-512,0
+		
+Tddd13:
+	Inherits@7: T13
+	Inherits@2: ^3x2Shape
+	RenderSprites:
+		Image: tddd13
+		Palette: player
+	Building:
+		Footprint: xxx xxx xxx
+		Dimensions: 3,3
+		LocalCenterOffset: 0,-512,0
+		
+Tddd14:
+	Inherits@7: T14
+	Inherits@2: ^3x2Shape
+	RenderSprites:
+		Image: tddd14
+		Palette: player
+	Building:
+		Footprint: xxx xxx xxx
+		Dimensions: 3,3
+		LocalCenterOffset: 0,-512,0
+		
+Tddd15:
+	Inherits@7: T15
+	Inherits@2: ^3x2Shape
+	RenderSprites:
+		Image: tddd15
+		Palette: player
+	Building:
+		Footprint: xxx xxx xxx
+		Dimensions: 3,3
+		LocalCenterOffset: 0,-512,0
+		
+Tddd17:
+	Inherits@7: T17
+	Inherits@2: ^3x2Shape
+	RenderSprites:
+		Image: tddd17
+		Palette: player
+	Building:
+		Footprint: xxx xxx xxx
+		Dimensions: 3,3
+		LocalCenterOffset: 0,-512,0
+
+^Dinosaur:
+	Inherits@ant: ^Infantry
+	RevealsShroud:
+		Range: 8c246
+	Mobile:
+		Locomotor: wheeled
+	UpdatesPlayerStatistics:
+		AddToArmyValue: true
+	Targetable:
+		TargetTypes: GroundActor, Dinosaur, Vehicle
+	Tooltip:
+		Name: Dinosaur
+		GenericName: Dinosaur
+	Armor:
+		Type: Heavy
+	Crushable:
+		CrushClasses: dinosaur
+	DeathSounds:
+		Voice: Die
+	Chronoshiftable:
+		ExplodeInstead: False
+		ChronoshiftSound: StarGateSound1.aud
+		ReturnToOrigin: False
+		TimeBarColor: EDFFB1
+	GrantConditionOnDamageState@light:
+		Condition: LightDamage
+		ValidDamageStates: Light
+	GrantConditionOnDamageState@medium:
+		Condition: MediumDamage
+		ValidDamageStates: Medium
+	GrantConditionOnDamageState@heavy:
+		Condition: HeavyDamage
+		ValidDamageStates: Heavy
+	GrantConditionOnDamageState@Critical:
+		Condition: CriticalDamage
+		ValidDamageStates: Critical
+	SelectionDecorations:
+		SelectionBoxColor: 15FF00
+	SpeedMultiplier@LightDamage:
+		Modifier: 110
+		RequiresCondition: LightDamage
+	SpeedMultiplier@MediumDamage:
+		Modifier: 120
+		RequiresCondition: MediumDamage
+	SpeedMultiplier@HeavyDamage:
+		Modifier: 140
+		RequiresCondition: HeavyDamage
+	SpeedMultiplier@CriticalDamage:
+		Modifier: 160
+		RequiresCondition: CriticalDamage
+	FirepowerMultiplier@LightDamage:
+		Modifier: 95
+		RequiresCondition: LightDamage
+	FirepowerMultiplier@MediumDamage:
+		Modifier: 90
+		RequiresCondition: MediumDamage
+	FirepowerMultiplier@HeavyDamage:
+		Modifier: 80
+		RequiresCondition: HeavyDamage
+	FirepowerMultiplier@CriticalDamage:
+		Modifier: 70
+		RequiresCondition: CriticalDamage
+	RevealsShroudMultiplier@LightDamage:
+		Modifier: 95
+		RequiresCondition: LightDamage
+	RevealsShroudMultiplier@MediumDamage:
+		Modifier: 90
+		RequiresCondition: MediumDamage
+	RevealsShroudMultiplier@HeavyDamage:
+		Modifier: 80
+		RequiresCondition: HeavyDamage
+	RevealsShroudMultiplier@CriticalDamage:
+		Modifier: 70
+		RequiresCondition: CriticalDamage
+	ReloadDelayMultiplier@LightDamage:
+		Modifier: 105
+		RequiresCondition: LightDamage
+	ReloadDelayMultiplier@MediumDamage:
+		Modifier: 110
+		RequiresCondition: MediumDamage
+	ReloadDelayMultiplier@HeavyDamage:
+		Modifier: 120
+		RequiresCondition: HeavyDamage
+	ReloadDelayMultiplier@CriticalDamage:
+		Modifier: 130
+		RequiresCondition: CriticalDamage
+	Buildable:
+		Queue: Dino
+		BuildPaletteOrder: 333
+	ScriptTriggers:
+	AttackFrontal:
+		Voice: Action
+		FacingTolerance: 0
+	AttackMove:
+		Voice: Action
+	WithInfantryBody:
+		DefaultAttackSequence: bite
+	AutoTarget:
+		AllowMovement: True
+		ScanRadius: 5
+		InitialStanceAI: AttackAnything
+		InitialStance: AttackAnything
+		EnableStances: True
+		MinimumScanTimeInterval: 30
+		MaximumScanTimeInterval: 60
+	Selectable:
+		Bounds: 2048, 2048
+		DecorationBounds: 2048, 2048
+	Huntable:
+	OwnerLostAction:
+		Action: ChangeOwner
+		Owner: Creeps
+	-WithDeathAnimation:
+
+^MonsterDeadBody:
+	Inherits@1: ^SpriteActor
+	Inherits@2: ^1x1Shape
+	GrantConditionOnPrerequisite@Blood:
+		Condition: blood_on
+		Prerequisites: blood_on
+	Valued:
+		Cost: 222
+	Health:
+		HP: 17500
+	Armor:
+		Type: Wood
+	HiddenUnderFog:
+		Type: CenterPosition
+	WithIdleOverlay:
+		StartSequence: die
+		Sequence: idle
+	Husk:
+		AllowedTerrain: Clear, Rough, Road, Ore, Gems, Beach, Bridge, River, Rock
+	KillsSelf:
+		Delay: 450, 950
+	SpawnActorOnDeath@blood1:
+		Probability: 11
+		Actor: bloodspot1
+		RequiresCondition: blood_on
+	SpawnActorOnDeath@blood2:
+		Probability: 11
+		Actor: bloodspot2
+		RequiresCondition: blood_on
+	SpawnActorOnDeath@blood3:
+		Probability: 11
+		Actor: bloodspot3
+		RequiresCondition: blood_on
+	SpawnActorOnDeath@blood4:
+		Probability: 11
+		Actor: bloodspot4
+		RequiresCondition: blood_on
+	SpawnActorOnDeath@blood5:
+		Probability: 11
+		Actor: bloodspot5
+		RequiresCondition: blood_on
+	SpawnActorOnDeath@blood6:
+		Probability: 11
+		Actor: bloodspot6
+		RequiresCondition: blood_on
+	SpawnActorOnDeath@blood7:
+		Probability: 11
+		Actor: bloodspot7
+		RequiresCondition: blood_on
+	SpawnActorOnDeath@blood8:
+		Probability: 11
+		Actor: bloodspot8
+		RequiresCondition: blood_on
+	SpawnActorOnDeath@blood9:
+		Probability: 11
+		Actor: bloodspot9
+		RequiresCondition: blood_on
+	SpawnActorOnDeath@blood10:
+		Probability: 11
+		Actor: bloodspot10
+		RequiresCondition: blood_on
+	HitShape:
+		Type: Circle
+			Radius: 488
+	Targetable:
+		TargetTypes: Ground, Husk, GroundActor, WaterActor
+	Tooltip:
+		GenericName: Dead Body
+	ScriptTriggers:
+
+	Selectable:
+		Bounds: 1024, 1024, 0, -170
+	BodyOrientation:
+	Huntable:
+		
+ALLOSAURUS:
+	Inherits: ^Dinosaur
+	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
+	Buildable:
+		Prerequisites: Allosaurusegg, dome, fix
+		Description: Strong vs Everything.
+	Tooltip:
+		Name: Allosaurus
+	Mobile:
+		Speed: 94
+	Valued:
+		Cost: 2150
+	Health:
+		HP: 61111
+	RevealsShroud:
+		Range: 8c2
+	Armament:
+		Weapon: AllosaurBit
+	AttackMove:
+		Voice: Move
+	RenderSprites:
+		Image: allosaurus
+	Voiced:
+		VoiceSet: AllosaurusVoice
+	ScaredyCat:
+		PanicSpeedModifier: 200
+		PanicChance: 75
+		PanicDuration: 33
+	SpawnActorOnDeath:
+		Actor: ALLOSAURUS.Dead
+
+ALLOSAURUS.Dead:
+	Inherits: ^MonsterDeadBody
+	Tooltip:
+		Name: Allosaurus (Dead)
+	RenderSprites:
+		Image: allosaurus.dead
+
+allosauruslg:
+	Inherits: ALLOSAURUS
+	-Buildable:
+	Tooltip:
+		Name: Allosaurus
+	Selectable:
+		Bounds: 2548, 2048
+		DecorationBounds: 2548, 2048
+	Health:
+		HP: 65000
+	Mobile:
+		Speed: 97
+	RevealsShroud:
+		Range: 8c2
+	RenderSprites:
+		Image: allosauruslg
+	Voiced:
+		VoiceSet: AllosaurusVoice
+	ScaredyCat:
+		PanicSpeedModifier: 200
+		PanicChance: 75
+		PanicDuration: 33
+	SpawnActorOnDeath:
+		Actor: allosauruslg.Dead
+
+allosauruslg.Dead:
+	Inherits: ALLOSAURUS.Dead
+	RenderSprites:
+		Image: allosauruslg.dead
+
+allosaurussm:
+	Inherits: ALLOSAURUS
+	-Buildable:
+	Tooltip:
+		Name: Allosaurus baby
+	Health:
+		HP: 55000
+	Mobile:
+		Speed: 90
+	RevealsShroud:
+		Range: 8c2
+	RenderSprites:
+		Image: allosaurussm
+	Armament:
+		Weapon: babyAllosaurBit
+	Voiced:
+		VoiceSet: AllosaurusVoice
+	ScaredyCat:
+		PanicSpeedModifier: 200
+		PanicChance: 75
+		PanicDuration: 33
+	SpawnActorOnDeath:
+		Actor: allosaurussm.Dead
+
+allosaurussm.Dead:
+	Inherits: ALLOSAURUS.Dead
+	RenderSprites:
+		Image: allosaurussm.dead
+
+allosaurusegg:
+	Inherits@egg: MONSTEREGG
+	Tooltip:
+		Name: Allosaurus Egg
+	RenderSprites:
+		Image: allosaurusegg
+		Palette: player
+	ProvidesPrerequisite:
+		Prerequisite: Allosaurusegg
+
+TYREX:
+	Inherits: ^Dinosaur
+	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
+	Buildable:
+		Prerequisites: Trexegg, dome, fix
+		Description: Strong vs Everything.
+	Valued:
+		Cost: 2200
+	Tooltip:
+		Name: Tyranosaurus Rex
+	Selectable:
+		Bounds: 2548, 2048
+		DecorationBounds: 2548, 2048
+	Health:
+		HP: 70000
+	Mobile:
+		Speed: 85
+	RevealsShroud:
+		Range: 9c2
+	Armament:
+		Weapon: TRexBit
+	AttackMove:
+		Voice: Move
+	RenderSprites:
+		Image: tyrex
+	Voiced:
+		VoiceSet: TrexVoice
+		Volume: 1.2
+	GrantConditionWhileAiming:
+		Condition: run
+	SpeedMultiplier:
+		Modifier: 175
+		RequiresCondition: run
+	SpawnActorOnDeath:
+		Actor: TYREX.Dead
+
+TYREX.Dead:
+	Inherits: ^MonsterDeadBody
+	Tooltip:
+		Name: Tyranosaurus Rex (Dead)
+	RenderSprites:
+		Image: tyrex.dead
+
+tyrexlg:
+	Inherits: TYREX
+	-Buildable:
+	Tooltip:
+		Name: Tyranosaurus Rex
+	Health:
+		HP: 72000
+	Mobile:
+		Speed: 88
+	RevealsShroud:
+		Range: 9c2
+	RenderSprites:
+		Image: tyrexlg
+	Voiced:
+		VoiceSet: TrexVoice
+		Volume: 1.2
+	GrantConditionWhileAiming:
+		Condition: run
+	SpeedMultiplier:
+		Modifier: 175
+		RequiresCondition: run
+	SpawnActorOnDeath:
+		Actor: tyrexlg.Dead
+
+tyrexlg.Dead:
+	Inherits: TYREX.Dead
+	RenderSprites:
+		Image: tyrexlg.dead
+
+tyrexsm:
+	Inherits: TYREX
+	-Buildable:
+	Tooltip:
+		Name: Tyranosaurus Rex baby
+	Health:
+		HP: 58000
+	Mobile:
+		Speed: 80
+	RevealsShroud:
+		Range: 9c2
+	RenderSprites:
+		Image: tyrexsm
+	Armament:
+		Weapon: BabyTRexBit
+	Voiced:
+		VoiceSet: TrexVoice
+		Volume: 1.2
+	GrantConditionWhileAiming:
+		Condition: run
+	SpeedMultiplier:
+		Modifier: 175
+		RequiresCondition: run
+	SpawnActorOnDeath:
+		Actor: tyrexsm.Dead
+
+tyrexsm.Dead:
+	Inherits: TYREX.Dead
+	RenderSprites:
+		Image: tyrexsm.dead
+
+trexegg:
+	Inherits@egg: MONSTEREGG
+	Tooltip:
+		Name: Tyranosaurus Rex Egg
+	RenderSprites:
+		Image: trexegg
+		Palette: player
+	ProvidesPrerequisite:
+		Prerequisite: Trexegg
+STEGOSAUR:
+	Inherits: ^Dinosaur
+	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
+	Buildable:
+		BuildPaletteOrder: 332
+		Prerequisites: Stegosaurusegg, dome, fix
+		Description: Plant Eater.\n Strong vs Everything.\n Territory keeper Dinosaurus
+	Valued:
+		Cost: 2000
+	Tooltip:
+		Name: Stegosaur
+	Selectable:
+		Bounds: 2148, 2048
+		DecorationBounds: 2148, 2048
+	Health:
+		HP: 65333
+	Mobile:
+		Speed: 58
+	RevealsShroud:
+		Range: 7c2
+	Armament:
+		Weapon: StegosaurStomp
+	AutoTarget:
+		AllowMovement: True
+		ScanRadius: 5
+		InitialStance: AttackAnything
+		InitialStanceAI: AttackAnything
+		EnableStances: True
+		MinimumScanTimeInterval: 33
+		MaximumScanTimeInterval: 66
+	RenderSprites:
+		Image: stegosaur
+	Voiced:
+		VoiceSet: StegosaurVoice
+		Volume: 1.2
+	GrantConditionWhileAiming:
+		Condition: run
+	SpeedMultiplier:
+		Modifier: 150
+		RequiresCondition: run
+	SpawnActorOnDeath:
+		Actor: STEGOSAUR.Dead
+	Wanders:
+		MinMoveDelay: 250
+		MaxMoveDelay: 320
+
+STEGOSAUR.Dead:
+	Inherits: ^MonsterDeadBody
+	Tooltip:
+		Name: Stegosaur (Dead)
+	RenderSprites:
+		Image: stegosaur.dead
+
+stegosaurlg:
+	Inherits: STEGOSAUR
+	-Buildable:
+	Tooltip:
+		Name: Stegosaur
+	Health:
+		HP: 68500
+	Mobile:
+		Speed: 62
+	RevealsShroud:
+		Range: 7c2
+	RenderSprites:
+		Image: stegosaurlg
+	Voiced:
+		VoiceSet: StegosaurVoice
+		Volume: 1.2
+	GrantConditionWhileAiming:
+		Condition: run
+	SpeedMultiplier:
+		Modifier: 150
+		RequiresCondition: run
+	SpawnActorOnDeath:
+		Actor: stegosaurlg.Dead
+
+stegosaurlg.Dead:
+	Inherits: STEGOSAUR.Dead
+	RenderSprites:
+		Image: stegosaurlg.dead
+
+stegosaursm:
+	Inherits: STEGOSAUR
+	-Buildable:
+	Tooltip:
+		Name: Stegosaur baby
+	Health:
+		HP: 50000
+
+	Mobile:
+		Speed: 55
+	RevealsShroud:
+		Range: 7c2
+	RenderSprites:
+		Image: stegosaursm
+	Armament:
+		Weapon: BabyStegosaurStomp
+	Voiced:
+		VoiceSet: StegosaurVoice
+		Volume: 1.2
+	GrantConditionWhileAiming:
+		Condition: run
+	SpeedMultiplier:
+		Modifier: 150
+		RequiresCondition: run
+	SpawnActorOnDeath:
+		Actor: stegosaursm.Dead
+	Wanders:
+		MinMoveDelay: 150
+		MaxMoveDelay: 220
+stegosaursm.Dead:
+	Inherits: STEGOSAUR.Dead
+	RenderSprites:
+		Image: stegosaursm.dead
+
+stegosaurusegg:
+	Inherits@egg: MONSTEREGG
+	Tooltip:
+		Name: Stegosaur Egg
+	RenderSprites:
+		Image: stegosaurusegg
+		Palette: player
+	ProvidesPrerequisite:
+		Prerequisite: Stegosaurusegg
+
+TRICERATOPS:
+	Inherits: ^Dinosaur
+	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
+	Buildable:
+		BuildPaletteOrder: 333
+		Prerequisites: Triceratopsegg, dome, fix
+		Description: Plant Eater.\n Strong vs Everything.\n Territory keeper Dinosaurus
+	Valued:
+		Cost: 1900
+	Tooltip:
+		Name: Triceratops
+	Selectable:
+		Bounds: 2248, 2048
+		DecorationBounds: 2248, 2048
+	Health:
+		HP: 59555
+	Mobile:
+		Speed: 73
+	RevealsShroud:
+		Range: 7c2
+	Armament:
+		Weapon: TriceratopsStomp
+	AutoTarget:
+		AllowMovement: True
+		ScanRadius: 5
+		InitialStance: AttackAnything
+		InitialStanceAI: AttackAnything
+		EnableStances: True
+		MinimumScanTimeInterval: 33
+		MaximumScanTimeInterval: 66
+	RenderSprites:
+		Image: triceratops
+	Voiced:
+		VoiceSet: TriceratopsVoice
+		Volume: 1.2
+	GrantConditionWhileAiming:
+		Condition: run
+	SpeedMultiplier:
+		Modifier: 150
+		RequiresCondition: run
+	SpawnActorOnDeath:
+		Actor: TRICERATOPS.Dead
+	Wanders:
+		MinMoveDelay: 75
+		MaxMoveDelay: 450
+TRICERATOPS.Dead:
+	Inherits: ^MonsterDeadBody
+	Tooltip:
+		Name: Triceratops (Dead)
+	RenderSprites:
+		Image: Triceratops.dead
+
+triceratopslg:
+	Inherits: TRICERATOPS
+	-Buildable:
+	Tooltip:
+		Name: Triceratops
+	Health:
+		HP: 62000
+	Mobile:
+		Speed: 76
+	RevealsShroud:
+		Range: 7c2
+	RenderSprites:
+		Image: triceratopslg
+	Voiced:
+		VoiceSet: TriceratopsVoice
+		Volume: 1.2
+	GrantConditionWhileAiming:
+		Condition: run
+	SpeedMultiplier:
+		Modifier: 150
+		RequiresCondition: run
+	SpawnActorOnDeath:
+		Actor: triceratopslg.Dead
+
+triceratopslg.Dead:
+	Inherits: TRICERATOPS.Dead
+	RenderSprites:
+		Image: triceratopslg.dead
+
+triceratopssm:
+	Inherits: TRICERATOPS
+	-Buildable:
+	Tooltip:
+		Name: Triceratops baby
+	Health:
+		HP: 45000
+	Mobile:
+		Speed: 70
+	RevealsShroud:
+		Range: 7c2
+	RenderSprites:
+		Image: triceratopssm
+	Armament:
+		Weapon: BabyTriceratopsStomp
+	Voiced:
+		VoiceSet: TriceratopsVoice
+		Volume: 1.2
+	GrantConditionWhileAiming:
+		Condition: run
+	SpeedMultiplier:
+		Modifier: 150
+		RequiresCondition: run
+	SpawnActorOnDeath:
+		Actor: triceratopssm.Dead
+	Wanders:
+		MinMoveDelay: 50
+		MaxMoveDelay: 350
+triceratopssm.Dead:
+	Inherits: TRICERATOPS.Dead
+	RenderSprites:
+		Image: triceratopssm.dead
+
+triceratopsegg:
+	Inherits@egg: MONSTEREGG
+	Tooltip:
+		Name: Triceratops Egg
+	RenderSprites:
+		Image: triceratopsegg
+		Palette: player
+	ProvidesPrerequisite:
+		Prerequisite: Triceratopsegg
+
+BRACHIOSAURUS:
+	Inherits: ^Dinosaur
+	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
+	Buildable:
+		Prerequisites: Brachiosaurusegg, dome, fix
+		Description: Plant Eater.\n Strong vs Everything.\n reaches air units.
+	Valued:
+		Cost: 2500
+	Tooltip:
+		Name: Brachiosaurus
+	Selectable:
+		Bounds: 2748, 2048
+		DecorationBounds: 2748, 2048
+	Health:
+		HP: 100000
+	Mobile:
+		Speed: 55
+		Locomotor: heavytracked
+	RevealsShroud:
+		Range: 12c2
+	Armament:
+		Weapon: BrachiosaurusStomp
+	AutoTarget:
+		AllowMovement: True
+		ScanRadius: 7
+		InitialStance: AttackAnything
+		InitialStanceAI: AttackAnything
+		EnableStances: True
+		MinimumScanTimeInterval: 33
+		MaximumScanTimeInterval: 66
+	RenderSprites:
+		Image: brachiosaurus
+	Voiced:
+		VoiceSet: BrachiosaurusVoice
+		Volume: 1.2
+	SpawnActorOnDeath:
+		Actor: BRACHIOSAURUS.Dead
+
+BRACHIOSAURUS.Dead:
+	Inherits: ^MonsterDeadBody
+	Tooltip:
+		Name: Brachiosaurus (Dead)
+	RenderSprites:
+		Image: brachiosaurus.dead
+
+brachiosauruslg:
+	Inherits: BRACHIOSAURUS
+	-Buildable:
+	Tooltip:
+		Name: Brachiosaurus
+	Health:
+		HP: 100999
+	Mobile:
+		Speed: 55
+		Locomotor: heavytracked
+	RevealsShroud:
+		Range: 12c2
+	RenderSprites:
+		Image: brachiosauruslg
+	Voiced:
+		VoiceSet: BrachiosaurusVoice
+		Volume: 1.2
+	SpawnActorOnDeath:
+		Actor: brachiosauruslg.Dead
+
+brachiosauruslg.Dead:
+	Inherits: BRACHIOSAURUS.Dead
+	RenderSprites:
+		Image: brachiosauruslg.dead
+
+brachiosaurussm:
+	Inherits: BRACHIOSAURUS
+	-Buildable:
+	Tooltip:
+		Name: Brachiosaurus baby
+	Selectable:
+		Bounds: 2048, 2048
+		DecorationBounds: 2048, 2048
+	Health:
+		HP: 90000
+	Mobile:
+		Speed: 53
+		Locomotor: heavytracked
+	RevealsShroud:
+		Range: 12c2
+	RenderSprites:
+		Image: brachiosaurussm
+	Armament:
+		Weapon: BabyBrachiosaurusStomp
+	Voiced:
+		VoiceSet: BrachiosaurusVoice
+		Volume: 1.2
+	SpawnActorOnDeath:
+		Actor: brachiosaurussm.Dead
+
+brachiosaurussm.Dead:
+	Inherits: BRACHIOSAURUS.Dead
+	RenderSprites:
+		Image: brachiosaurussm.dead
+
+brachiosaurusegg:
+	Inherits@egg: MONSTEREGG
+	Tooltip:
+		Name: Brachiosaurus Egg
+	RenderSprites:
+		Image: brachiosaurusegg
+		Palette: player
+	ProvidesPrerequisite:
+		Prerequisite: Brachiosaurusegg
+
+parasaur:
+	Inherits: ^Dinosaur
+	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
+	WithColoredOverlay@greendino:
+		Color: 0eff644f
+	Buildable:
+		BuildPaletteOrder: 331
+		Prerequisites: Parasauregg, dome, fix
+		Description: Plant Eater.\n Strong toxic breath vs Everything.\n Migrating herd Dinosaurus
+	Valued:
+		Cost: 1666
+	Tooltip:
+		Name: Parasaurus
+	Health:
+		HP: 24000
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 59
+	RevealsShroud:
+		Range: 10c333
+	Armament:
+		Weapon: ParasaurLauncher
+		MuzzleSequence: muzzle
+		MuzzlePalette: invgreen
+	Armament@PRIMARY:
+		Weapon: ToxicballAA
+		LocalOffset: 675, 120, 700
+		FireDelay: 8
+		MuzzleSequence: muzzle
+		MuzzlePalette: invgreen
+	Armament@SECONDARY:
+		Weapon: ToxicballAA
+		LocalOffset: 675, -120, 700
+		FireDelay: 10
+		MuzzleSequence: muzzle
+		MuzzlePalette: invgreen
+	AutoTarget:
+		AllowMovement: True
+		ScanRadius: 9
+		InitialStance: AttackAnything
+		InitialStanceAI: AttackAnything
+		EnableStances: True
+		MinimumScanTimeInterval: 10
+		MaximumScanTimeInterval: 20
+	RenderSprites:
+		Image: parasaur
+	Voiced:
+		VoiceSet: ParasaurusVoice
+		Volume: 1.2
+	SpawnActorOnDeath:
+		Actor: parasaur.Dead
+	Wanders:
+		MinMoveDelay: 500
+		MaxMoveDelay: 1000
+	AutoTargetPriority:
+		ValidTargets:  Air, Ground, Water
+
+parasaur.Dead:
+	Inherits: ^MonsterDeadBody
+	WithColoredOverlay@greendino:
+		Color: 0eff644f
+	Tooltip:
+		Name: parasaur (Dead)
+	RenderSprites:
+		Image: parasaur.dead
+
+parasaurlg:
+	Inherits: parasaur
+	-Buildable:
+	Tooltip:
+		Name: Parasaurus
+	Health:
+		HP: 26000
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 64
+	RevealsShroud:
+		Range: 10c333
+	RenderSprites:
+		Image: parasaurlg
+	Voiced:
+		VoiceSet: ParasaurusVoice
+		Volume: 1.2
+	SpawnActorOnDeath:
+		Actor: parasaurlg.Dead
+
+parasaurlg.Dead:
+	Inherits: parasaur.Dead
+	RenderSprites:
+		Image: parasaurlg.dead
+
+parasaursm:
+	Inherits: parasaur
+	-Buildable:
+	Tooltip:
+		Name: Parasaurus baby
+	Health:
+		HP: 12000
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 54
+	RevealsShroud:
+		Range: 10c333
+	RenderSprites:
+		Image: parasaursm
+	Armament:
+		Weapon: BabyParasaurLauncher
+		MuzzleSequence: muzzle
+		MuzzlePalette: invgreen
+	Voiced:
+		VoiceSet: ParasaurusVoice
+		Volume: 1.2
+	SpawnActorOnDeath:
+		Actor: parasaursm.Dead
+	Wanders:
+		MinMoveDelay: 250
+		MaxMoveDelay: 750
+
+parasaursm.Dead:
+	Inherits: parasaur.Dead
+	RenderSprites:
+		Image: parasaursm.dead
+
+parasauregg:
+	Inherits@egg: MONSTEREGG
+	Tooltip:
+		Name: Parasaurus Egg
+	RenderSprites:
+		Image: parasauregg
+		Palette: player
+	WithColoredOverlay@greenegg:
+		Color: 0eff642b
+	ProvidesPrerequisite:
+		Prerequisite: Parasauregg
+
+GALLIMUS:
+	Inherits: ^Dinosaur
+	WithColoredOverlay@bluedino:
+		Color: 0e96ff61
+	Buildable:
+		BuildPaletteOrder: 330
+		Prerequisites: Gallimusegg
+		Description: Timid scavenger.\n Anti Infantry only, fast on attack.
+	Valued:
+		Cost: 1222
+	Tooltip:
+		Name: Gallimus
+	Selectable:
+		Bounds: 1548, 1048
+		DecorationBounds: 1548, 1048
+	Health:
+		HP: 7300
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 222
+		Locomotor: foot
+	RevealsShroud:
+		Range: 7c222
+	Armament:
+		Weapon: Claw3
+		ReloadingCondition: attack-cooldown
+	AttackMove:
+		Voice: Move
+	GrantConditionOnAttack:
+		Condition: eating
+		RevokeDelay: 20
+	GrantConditionWhileAiming:
+		Condition: run
+	AutoTarget:
+		AllowMovement: True
+		ScanRadius: 7
+		InitialStance: AttackAnything
+		InitialStanceAI: AttackAnything
+		EnableStances: True
+		MinimumScanTimeInterval: 10
+		MaximumScanTimeInterval: 20
+	AutoTargetPriority@DEFAULT:
+		ValidTargets: Infantry, Dinosaur
+	IgnoresDisguise:
+	DetectCloaked:
+	RenderSprites:
+		Image: gallimus
+	Voiced:
+		VoiceSet: ParasaurusVoice
+		Volume: 1
+	ScaredyCat:
+		PanicSpeedModifier: 150
+		AttackPanicChance: 75
+		PanicDuration: 200
+	WithInfantryBody:
+		MoveSequence: run
+		StandSequences: stand, stand2
+		DefaultAttackSequence: bite
+		RequiresCondition: !run
+	WithInfantryBody@RUN:
+		MoveSequence: run
+		RequiresCondition: run
+	SpeedMultiplier:
+		Modifier: 150
+		RequiresCondition: run
+	SpawnActorOnDeath:
+		Actor: GALLIMUS.Dead
+
+GALLIMUS.Dead:
+	Inherits: ^MonsterDeadBody
+	WithColoredOverlay@bluedino:
+		Color: 0e96ff61
+	Tooltip:
+		Name: Gallimus (Dead)
+	RenderSprites:
+		Image: gallimus.dead
+
+gallimuslg:
+	Inherits: GALLIMUS
+	-Buildable:
+	Tooltip:
+		Name: Gallimus
+	Health:
+		HP: 8500
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 218
+		Locomotor: foot
+		PauseOnCondition: attack-cooldown || eating
+	RevealsShroud:
+		Range: 8c222
+	RenderSprites:
+		Image: gallimuslg
+	Voiced:
+		VoiceSet: ParasaurusVoice
+		Volume: 1
+	SpawnActorOnDeath:
+		Actor: gallimuslg.Dead
+
+gallimuslg.Dead:
+	Inherits: GALLIMUS.Dead
+	RenderSprites:
+		Image: gallimuslg.dead
+
+gallimussm:
+	Inherits: GALLIMUS
+	-Buildable:
+	Tooltip:
+		Name: Gallimus baby
+	Health:
+		HP: 6600
+	Armor:
+		Type: Light
+	Mobile:
+		Speed: 200
+		Locomotor: foot
+		PauseOnCondition: attack-cooldown || eating
+	RevealsShroud:
+		Range: 8c222
+	RenderSprites:
+		Image: gallimussm
+	Armament:
+		Weapon: BabyClaw3
+		ReloadingCondition: attack-cooldown
+	Voiced:
+		VoiceSet: ParasaurusVoice
+		Volume: 1
+	SpawnActorOnDeath:
+		Actor: gallimussm.Dead
+
+gallimussm.Dead:
+	Inherits: GALLIMUS.Dead
+	RenderSprites:
+		Image: gallimussm.dead
+
+gallimusegg:
+	Inherits@egg: MONSTEREGG
+	Tooltip:
+		Name: Gallimus Egg
+	RenderSprites:
+		Image: gallimusegg
+		Palette: player
+	WithColoredOverlay@blueegg:
+		Color: 0e96ff2b
+	ProvidesPrerequisite:
+		Prerequisite: Gallimusegg

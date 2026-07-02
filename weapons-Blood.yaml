@@ -1,0 +1,20 @@
+Blood:
+	ValidTargets: Ground
+	Projectile: Bullet
+		Speed: 1c682
+	Warhead@1Dam: SpreadDamage
+		Spread: 1
+		Damage: 100
+		DamageTypes: Prone50Percent, TriggerProne, BulletDeath
+		ValidTargets: Ground
+	Warhead@2Eff: CreateEffect
+		Explosions: splat1, splat2
+		ExplosionPalette: special_red
+	Warhead@3Eff: CreateEffect
+		Delay: 4
+		Explosions: splat1, splat2
+		ExplosionPalette: special_red
+	Warhead@4Eff: CreateEffect
+		Delay: 8
+		Explosions: splat3
+		ExplosionPalette: special_red

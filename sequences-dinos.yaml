@@ -1,0 +1,1886 @@
+explosion:
+	big_napalmtd:
+		Filename: napalm3td.shp
+
+grass:
+	idle:
+		Filename: clear1.tem
+		Start: 0
+		Offset: 0, 0
+		ZOffset: -10000
+
+td03:
+	Defaults:
+		Filename: t03.tem
+		TilesetFilenames:
+			SNOW: t03.sno
+	idle:
+		Scale: 1.5
+td10:
+	Defaults:
+		Filename: t10.tem
+		TilesetFilenames:
+			SNOW: t10.sno
+	idle:
+		Scale: 1.5
+td11:
+	Defaults:
+		Filename: t11.tem
+		TilesetFilenames:
+			SNOW: t11.sno
+	idle:
+		Scale: 1.5
+td12:
+	Defaults:
+		Filename: t12.tem
+		TilesetFilenames:
+			SNOW: t12.sno
+	idle:
+		Scale: 1.5
+td13:
+	Defaults:
+		Filename: t13.tem
+		TilesetFilenames:
+			SNOW: t13.sno
+	idle:
+		Scale: 1.5
+td14:
+	Defaults:
+		Filename: t14.tem
+		TilesetFilenames:
+			SNOW: t14.sno
+	idle:
+		Scale: 1.5
+td15:
+	Defaults:
+		Filename: t15.tem
+		TilesetFilenames:
+			SNOW: t15.sno
+	idle:
+		Scale: 1.5
+td17:
+	Defaults:
+		Filename: t17.tem
+		TilesetFilenames:
+			SNOW: t17.sno
+	idle:
+		Scale: 1.5
+tdd03:
+	Defaults:
+		Filename: t03.tem
+		TilesetFilenames:
+			SNOW: t03.sno
+	idle:
+		Scale: 1.9
+tdd10:
+	Defaults:
+		Filename: t10.tem
+		TilesetFilenames:
+			SNOW: t10.sno
+	idle:
+		Scale: 1.9
+tdd11:
+	Defaults:
+		Filename: t11.tem
+		TilesetFilenames:
+			SNOW: t11.sno
+	idle:
+		Scale: 1.9
+tdd12:
+	Defaults:
+		Filename: t12.tem
+		TilesetFilenames:
+			SNOW: t12.sno
+	idle:
+		Scale: 1.9
+tdd13:
+	Defaults:
+		Filename: t13.tem
+		TilesetFilenames:
+			SNOW: t13.sno
+	idle:
+		Scale: 1.9
+tdd14:
+	Defaults:
+		Filename: t14.tem
+		TilesetFilenames:
+			SNOW: t14.sno
+	idle:
+		Scale: 1.9
+tdd15:
+	Defaults:
+		Filename: t15.tem
+		TilesetFilenames:
+			SNOW: t15.sno
+	idle:
+		Scale: 1.9
+tdd17:
+	Defaults:
+		Filename: t17.tem
+		TilesetFilenames:
+			SNOW: t17.sno
+	idle:
+		Scale: 1.9
+tddd03:
+	Defaults:
+		Filename: t03.tem
+		TilesetFilenames:
+			SNOW: t03.sno
+	idle:
+		Scale: 2.2
+tddd10:
+	Defaults:
+		Filename: t10.tem
+		TilesetFilenames:
+			SNOW: t10.sno
+	idle:
+		Scale: 2.2
+tddd11:
+	Defaults:
+		Filename: t11.tem
+		TilesetFilenames:
+			SNOW: t11.sno
+	idle:
+		Scale: 2.2
+tddd12:
+	Defaults:
+		Filename: t12.tem
+		TilesetFilenames:
+			SNOW: t12.sno
+	idle:
+		Scale: 2.2
+tddd13:
+	Defaults:
+		Filename: t13.tem
+		TilesetFilenames:
+			SNOW: t13.sno
+	idle:
+		Scale: 2.2
+tddd14:
+	Defaults:
+		Filename: t14.tem
+		TilesetFilenames:
+			SNOW: t14.sno
+	idle:
+		Scale: 2.2
+tddd15:
+	Defaults:
+		Filename: t15.tem
+		TilesetFilenames:
+			SNOW: t15.sno
+	idle:
+		Scale: 2.2
+tddd17:
+	Defaults:
+		Filename: t17.tem
+		TilesetFilenames:
+			SNOW: t17.sno
+	idle:
+		Scale: 2.2
+
+gtek:
+	idle:
+		Filename: gtek.shp
+		Scale: 1.8
+	damaged-idle:
+		Filename: gtek.shp
+		Start: 1
+		Scale: 1.8
+	make:
+		Filename: atekmake.shp
+		Length: *
+	active:
+		Filename: sputdoor.shp
+		Length: *
+		Offset: -4,0
+	bib:
+		Filename: bib3.tem
+		TilesetFilenames:
+			SNOW: bib3.sno
+			DESERT: bib3.des
+		Length: *
+		Scale: 2.2
+	icon:
+		Filename: atekicon.shp
+
+allosaurus:
+	Defaults:
+		Filename: allosaurus.shp
+		Scale: 1.2
+	stand:
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	stand2:
+		Start: 8
+		Length: 8
+		ZOffset: 200
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 200
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+		Tick: 25
+	die:
+		Scale: 1.2
+		Start: 104
+		Length: 8
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 400
+		Offset: 0,-10
+	icon:
+		Filename: allosauricon.shp
+
+allosaurus.dead:
+	Defaults:
+		Filename: allosaurus.shp
+		Scale: 1.2
+	idle:
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Start: 104
+		Length: 8
+		ZOffset: -125
+		Offset: 0,-10
+
+allosauruslg:
+	Defaults:
+		Filename: allosaurus.shp
+		Scale: 1.3
+	stand:
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	stand2:
+		Start: 8
+		Length: 8
+		ZOffset: 200
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 200
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+		Tick: 25
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: 200
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 400
+	icon:
+		Filename: allosauricon.shp
+
+allosauruslg.dead:
+	Defaults:
+		Filename: allosaurus.shp
+		Scale: 1.3
+	idle:
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: -125
+		Offset: 0,-10
+
+allosaurussm:
+	Defaults:
+		Filename: allosaurus.shp
+	stand:
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	stand2:
+		Start: 8
+		Length: 8
+		ZOffset: 200
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 200
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+		Tick: 25
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: 200
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 400
+	icon:
+		Filename: allosauricon.shp
+
+allosaurussm.dead:
+	Defaults:
+		Filename: allosaurus.shp
+	idle:
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: -125
+		Offset: 0,-10
+
+allosaurusegg:
+	Defaults:
+		Filename: godzillaegg.shp
+		Scale: 0.8
+	idle:
+		Start: 0
+		Length: *
+		Tick: 100
+	dead:
+		Start: 0
+	damaged-idle:
+		Start: 0
+		Length: *
+	make:
+		Start: 0
+		Length: *
+	icon:
+		Filename: fturicon.shp
+		Start: 0
+
+tyrex:
+	Defaults:
+		Filename: tyrex.shp
+		Scale: 1.4
+	stand:
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	stand2:
+		Start: 8
+		Length: 8
+		ZOffset: 200
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 200
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+		Tick: 25
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: 200
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 400
+		Offset: 0,-10
+	icon:
+		Filename: tyrexicon.shp
+
+tyrex.dead:
+	Defaults:
+		Filename: tyrex.shp
+		Scale: 1.4
+	idle:
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: -125
+		Offset: 0,-10
+
+tyrexlg:
+	Defaults:
+		Filename: tyrex.shp
+		Scale: 1.5
+	stand:
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	stand2:
+		Start: 8
+		Length: 8
+		ZOffset: 200
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 200
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+		Tick: 25
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: 200
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 400
+	icon:
+		Filename: tyrexicon.shp
+
+tyrexlg.dead:
+	Defaults:
+		Filename: tyrex.shp
+		Scale: 1.5
+	idle:
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: -125
+		Offset: 0,-10
+
+tyrexsm:
+	Defaults:
+		Filename: tyrex.shp
+	stand:
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	stand2:
+		Start: 8
+		Length: 8
+		ZOffset: 200
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 200
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 200
+		Offset: 0,-10
+		Tick: 25
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: 200
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 400
+	icon:
+		Filename: tyrexicon.shp
+
+tyrexsm.dead:
+	Defaults:
+		Filename: tyrex.shp
+	idle:
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: -125
+		Offset: 0,-10
+
+trexegg:
+	Defaults:
+		Filename: godzillaegg.shp
+		Scale: 0.9
+	idle:
+		Start: 0
+		Length: *
+		Tick: 100
+	dead:
+		Start: 0
+	damaged-idle:
+		Start: 0
+		Length: *
+	make:
+		Start: 0
+		Length: *
+	icon:
+		Filename: fturicon.shp
+		Start: 0
+
+triceratops:
+	Defaults:
+		Filename: triceratops.shp
+		Scale: 1.3
+	stand:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	stand2:
+		Start: 8
+		Length: 8
+		ZOffset: 100
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 100
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+		Tick: 35
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 400
+		ZOffset: -511
+		Offset: 0,-10
+	icon:
+		Filename: triceratopsicon.shp
+
+triceratops.dead:
+	Defaults:
+		Filename: triceratops.shp
+		Scale: 1.3
+	idle:
+		Filename: triceratops.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Filename: triceratops.shp
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: -125
+		Offset: 0,-10
+
+triceratopslg:
+	Defaults:
+		Filename: triceratops.shp
+		Scale: 1.4
+	stand:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	stand2:
+		Start: 8
+		Length: 8
+		ZOffset: 100
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 100
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+		Tick: 35
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: 100
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 400
+	icon:
+		Filename: triceratopsicon.shp
+
+triceratopslg.dead:
+	Defaults:
+		Filename: triceratops.shp
+		Scale: 1.4
+	idle:
+		Filename: triceratops.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Filename: triceratops.shp
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: -125
+		Offset: 0,-10
+
+triceratopssm:
+	Defaults:
+		Filename: triceratops.shp
+		Scale: 1.2
+	stand:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	stand2:
+		Start: 8
+		Length: 8
+		ZOffset: 100
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 100
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+		Tick: 35
+	die:
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: 100
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 400
+	icon:
+		Filename: triceratopsicon.shp
+
+triceratopssm.dead:
+	Defaults:
+		Filename: triceratops.shp
+		Scale: 1.2
+	idle:
+		Filename: triceratops.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Filename: triceratops.shp
+		Start: 104
+		Length: 8
+		Tick: 300
+		ZOffset: -125
+		Offset: 0,-10
+
+triceratopsegg:
+	Defaults:
+		Filename: godzillaegg.shp
+		Scale: 0.6
+	idle:
+		Start: 0
+		Length: *
+		Tick: 100
+	dead:
+		Start: 0
+	damaged-idle:
+		Start: 0
+		Length: *
+	make:
+		Start: 0
+		Length: *
+	icon:
+		Filename: fturicon.shp
+		Start: 0
+
+stegosaur:
+	Defaults:
+		Filename: stegosaur.shp
+		Scale: 1.3
+	idle:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	idle1:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	idle2:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	stand:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	stand2:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 100
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+		Tick: 45
+	die:
+		Start: 104
+		Length: 8
+		Tick: 280
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 280
+		Offset: 0,-10
+	icon:
+		Filename: stegosauricon.shp
+
+stegosaur.dead:
+	Defaults:
+		Filename: stegosaur.shp
+		Scale: 1.3
+	idle:
+		Filename: stegosaur.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Filename: stegosaur.shp
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: -125
+		Offset: 0,-10
+
+stegosaurlg:
+	Defaults:
+		Filename: stegosaur.shp
+		Scale: 1.4
+	idle:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	idle1:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	idle2:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	stand:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	stand2:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 100
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+		Tick: 45
+	die:
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: 100
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 280
+	icon:
+		Filename: stegosauricon.shp
+
+stegosaurlg.dead:
+	Defaults:
+		Filename: stegosaur.shp
+		Scale: 1.4
+	idle:
+		Filename: stegosaur.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Filename: stegosaur.shp
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: -125
+		Offset: 0,-10
+
+stegosaursm:
+	Defaults:
+		Filename: stegosaur.shp
+	idle:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	idle1:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	idle2:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	stand:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	stand2:
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 100
+		Offset: 0,-10
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 100
+		Offset: 0,-10
+		Tick: 45
+	die:
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: 100
+		Offset: 0,-10
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 280
+	icon:
+		Filename: stegosauricon.shp
+
+stegosaursm.dead:
+	Defaults:
+		Filename: stegosaur.shp
+	idle:
+		Filename: stegosaur.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-10
+	die:
+		Filename: stegosaur.shp
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: -125
+		Offset: 0,-10
+
+stegosaurusegg:
+	Defaults:
+		Filename: godzillaegg.shp
+		Scale: 0.7
+	idle:
+		Start: 0
+		Length: *
+		Tick: 100
+	dead:
+		Start: 0
+	damaged-idle:
+		Start: 0
+		Length: *
+	make:
+		Start: 0
+		Length: *
+	icon:
+		Filename: fturicon.shp
+		Start: 0
+
+brachiosaurus:
+	Defaults:
+		Filename: brachiosaurus.shp
+		Scale: 1.4
+	idle:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	idle1:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	idle2:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	stand:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	stand2:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 300
+		Offset: 0,-20
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+		Tick: 65
+	die:
+		Start: 58
+		Length: 4
+		Tick: 500
+		Offset: 0,-20
+	die-crushed:
+		Start: 58
+		Length: 4
+		Tick: 500
+		Offset: 0,-20
+	icon:
+		Filename: brachiosaurusicon.shp
+
+brachiosaurus.dead:
+	Defaults:
+		Scale: 1.4
+		Filename: brachiosaurus.shp
+	idle:
+		Filename: brachiosaurus.shp
+		Start: 61
+		ZOffset: -5000
+		Offset: 0,-20
+		Tick: 1600
+	die:
+		Filename: brachiosaurus.shp
+		Start: 58
+		Length: 4
+		Tick: 500
+		Offset: 0,-20
+		ZOffset: -225
+
+brachiosauruslg:
+	Defaults:
+		Filename: brachiosaurus.shp
+		Scale: 1.5
+	idle:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	idle1:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	idle2:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	stand:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	stand2:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 300
+		Offset: 0,-20
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+		Tick: 65
+	die:
+		Start: 58
+		Length: 4
+		Tick: 500
+		ZOffset: 300
+		Offset: 0,-20
+	die-crushed:
+		Start: 58
+		Length: 4
+		Tick: 500
+	icon:
+		Filename: brachiosaurusicon.shp
+
+brachiosauruslg.dead:
+	Defaults:
+		Filename: brachiosaurus.shp
+		Scale: 1.5
+	idle:
+		Filename: brachiosaurus.shp
+		Start: 61
+		ZOffset: -5000
+		Tick: 1600
+		Offset: 0,-20
+	die:
+		Filename: brachiosaurus.shp
+		Start: 58
+		Length: 4
+		Tick: 500
+		ZOffset: -225
+
+brachiosaurussm:
+	Defaults:
+		Filename: brachiosaurus.shp
+	idle:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	idle1:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	idle2:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	stand:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	stand2:
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 300
+		Offset: 0,-20
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 300
+		Offset: 0,-20
+		Tick: 65
+	die:
+		Start: 58
+		Length: 4
+		Tick: 500
+		Offset: 0,-20
+	die-crushed:
+		Start: 58
+		Length: 4
+		Tick: 500
+	icon:
+		Filename: brachiosaurusicon.shp
+
+brachiosaurussm.dead:
+	Defaults:
+		Filename: brachiosaurus.shp
+	idle:
+		Filename: brachiosaurus.shp
+		Start: 61
+		ZOffset: -5000
+		Offset: 0,-20
+		Tick: 1600
+	die:
+		Filename: brachiosaurus.shp
+		Start: 58
+		Length: 4
+		Tick: 500
+		Offset: 0,-20
+		ZOffset: -225
+
+brachiosaurusegg:
+	Defaults:
+		Filename: godzillaegg.shp
+	idle:
+		Start: 0
+		Length: *
+		Tick: 100
+	dead:
+		Start: 0
+	damaged-idle:
+		Start: 0
+		Length: *
+	make:
+		Start: 0
+		Length: *
+	icon:
+		Filename: fturicon.shp
+		Start: 0
+
+parasaur:
+	Defaults:
+		Filename: parasaur.shp
+		Scale: 1.3
+	idle:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	idle1:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	idle2:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	stand:
+		Filename: parasaur.shp
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	stand2:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 50
+		Offset: 0,-4
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		Offset: 0,-4
+	muzzle:
+		Length: *
+	die:
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: 50
+		Offset: 0,-4
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 280
+		Offset: 0,-4
+	icon:
+		Filename: parasauricon.shp
+
+parasaur.dead:
+	Defaults:
+		Filename: parasaur.shp
+		Scale: 1.3
+	idle:
+		Filename: parasaur.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+	die:
+		Filename: parasaur.shp
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: -125
+
+parasaurlg:
+	Defaults:
+		Filename: parasaur.shp
+		Scale: 1.4
+	idle:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	idle1:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	idle2:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	stand:
+		Filename: parasaur.shp
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	stand2:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 50
+		Offset: 0,-4
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	muzzle:
+		Length: *
+	die:
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: 50
+		Offset: 0,-4
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 280
+	icon:
+		Filename: parasauricon.shp
+
+parasaurlg.dead:
+	Defaults:
+		Filename: parasaur.shp
+		Scale: 1.4
+	idle:
+		Filename: parasaur.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+	die:
+		Filename: parasaur.shp
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: -125
+
+parasaursm:
+	Defaults:
+		Filename: parasaur.shp
+	idle:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	idle1:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	idle2:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	stand:
+		Filename: parasaur.shp
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	stand2:
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 50
+		Offset: 0,-4
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Offset: 0,-4
+	muzzle:
+		Length: *
+	die:
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: 50
+		Offset: 0,-4
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 280
+	icon:
+		Filename: parasauricon.shp
+
+parasaursm.dead:
+	Defaults:
+		Filename: parasaur.shp
+	idle:
+		Filename: parasaur.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+	die:
+		Filename: parasaur.shp
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: -125
+
+parasauregg:
+	Defaults:
+		Filename: godzillaegg.shp
+		Scale: 0.8
+	idle:
+		Start: 0
+		Length: *
+		Tick: 100
+	dead:
+		Start: 0
+	damaged-idle:
+		Start: 0
+		Length: *
+	make:
+		Start: 0
+		Length: *
+	icon:
+		Filename: fturicon.shp
+		Start: 0
+
+gallimus:
+	Defaults:
+		Filename: gallimus.shp
+		Scale: 1.2
+	idle:
+		Facings: 8
+		ZOffset: 50
+	idle1:
+		Facings: 8
+		ZOffset: 50
+	idle2:
+		Facings: 8
+		ZOffset: 50
+	stand:
+		Facings: 8
+		ZOffset: 50
+	stand2:
+		Facings: 8
+		ZOffset: 50
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 50
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Tick: 15
+	walk:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 50
+	eat:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Tick: 15
+	die1:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die2:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die3:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die4:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die5:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die6:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 280
+	jump:
+		Start: 8
+		Length: 8
+		Facings: 8
+	icon:
+		Filename: gallimusicon.shp
+
+gallimus.dead:
+	Defaults:
+		Filename: gallimus.shp
+		Scale: 1.2
+	idle:
+		Filename: gallimus.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+	die:
+		Filename: gallimus.shp
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: -125
+
+gallimuslg:
+	Defaults:
+		Filename: gallimus.shp
+		Scale: 1.3
+	idle:
+		Facings: 8
+		ZOffset: 50
+	idle1:
+		Facings: 8
+		ZOffset: 50
+	idle2:
+		Facings: 8
+		ZOffset: 50
+	stand:
+		Facings: 8
+		ZOffset: 50
+	stand2:
+		Facings: 8
+		ZOffset: 50
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 50
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Tick: 15
+	walk:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 50
+	eat:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Tick: 15
+	die1:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die2:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die3:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die4:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die5:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die6:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 280
+	jump:
+		Start: 8
+		Length: 8
+		Facings: 8
+	icon:
+		Filename: gallimusicon.shp
+
+
+gallimuslg.dead:
+	Defaults:
+		Filename: gallimus.shp
+		Scale: 1.3
+	idle:
+		Filename: gallimus.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+	die:
+		Filename: gallimus.shp
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: -125
+
+gallimussm:
+	Defaults:
+		Filename: gallimus.shp
+	idle:
+		Facings: 8
+		ZOffset: 50
+	idle1:
+		Facings: 8
+		ZOffset: 50
+	idle2:
+		Facings: 8
+		ZOffset: 50
+	stand:
+		Facings: 8
+		ZOffset: 50
+	stand2:
+		Facings: 8
+		ZOffset: 50
+	run:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 50
+	shoot:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+	bite:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Tick: 15
+	walk:
+		Start: 8
+		Length: 8
+		Facings: 8
+		Tick: 80
+		ZOffset: 50
+	eat:
+		Start: 72
+		Length: 4
+		Facings: 8
+		ZOffset: 50
+		Tick: 15
+	die1:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die2:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die3:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die4:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die5:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die6:
+		Start: 104
+		Length: 8
+		Tick: 280
+
+	die-crushed:
+		Start: 104
+		Length: 8
+		Tick: 280
+	jump:
+		Start: 8
+		Length: 8
+		Facings: 8
+	icon:
+		Filename: gallimusicon.shp
+
+
+gallimussm.dead:
+	Defaults:
+		Filename: gallimus.shp
+	idle:
+		Filename: gallimus.shp
+		Start: 111
+		ZOffset: -5000
+		Tick: 1600
+	die:
+		Filename: gallimus.shp
+		Start: 104
+		Length: 8
+		Tick: 280
+		ZOffset: -125
+
+gallimusegg:
+	Defaults:
+		Filename: godzillaegg.shp
+		Scale: 0.5
+	idle:
+		Start: 0
+		Length: *
+		Tick: 100
+	dead:
+		Start: 0
+	damaged-idle:
+		Start: 0
+		Length: *
+	make:
+		Start: 0
+		Length: *
+	icon:
+		Filename: fturicon.shp
+		Start: 0

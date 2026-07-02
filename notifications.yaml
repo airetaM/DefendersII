@@ -1,0 +1,7 @@
+Speech:
+	DefaultVariant: .aud
+	Notifications:
+		AntSound0: antbite
+		AntSound1: antdie
+		AntDeathSounds: vicer1
+

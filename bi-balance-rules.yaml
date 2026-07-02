@@ -1,0 +1,406 @@
+^Infantry:
+	DetectCloaked:
+		DetectionTypes: Underwater, Cloak
+
+^CommandoSkull:
+	WithDecoration@COMMANDOSKULL:
+		Image: pips
+		Sequence: pip-skull
+		Palette: effect
+		Position: TopLeft
+		ValidRelationships: Ally, Enemy, Neutral
+
+E7:
+	Inherits@COMMANDOSKULL: ^CommandoSkull
+
+SPY:
+	Inherits@COMMANDOSKULL: ^CommandoSkull
+	WithDecoration@COMMANDOSKULL:
+		RequiresCondition: tanyadisguise
+	Disguise:
+		DisguisedAsConditions:
+			e7: tanyadisguise
+
+MGG:
+	WithIdleOverlay@SPINNER:
+		PauseOnCondition: undeployed
+	CreatesShroud:
+		RequiresCondition: !undeployed
+	GrantConditionOnDeploy:
+		DeployedCondition: undeployed
+
+TSLA:
+	DetectCloaked:
+		DetectionTypes: Cloak, Underwater
+
+PBOX:
+	DetectCloaked:
+		DetectionTypes: Cloak, Underwater
+
+HBOX:
+	DetectCloaked:
+		DetectionTypes: Cloak, Underwater
+
+GUN:
+	DetectCloaked:
+		DetectionTypes: Cloak, Underwater
+
+FTUR:
+	DetectCloaked:
+		DetectionTypes: Cloak, Underwater
+
+AFLD:
+	Exit@1:
+		ExitCell: 1,3
+	Exit@2:
+		RequiresCondition: !being-captured
+		ExitCell: 0,0
+		Facing: 256
+	AirstrikePower@spyplane:
+		Description: Reveals an area of the map and submarines.
+	InfiltrateForSupportPower:
+		Types: SPY.England.Infiltrate
+	Targetable:
+		TargetTypes: GroundActor, C4, DetonateAttack, Structure, SPY.England.Infiltrate
+
+STEK:
+	InfiltrateForSupportPower:
+		Proxy: powerproxy.sonarpulse
+		Types: SpyInfiltrate
+	Targetable:
+		TargetTypes: GroundActor, C4, DetonateAttack, Structure, SpyInfiltrate
+
+ATEK:
+	GpsPower:
+		PauseOnCondition: disabled || !gpsactivated
+		ChargeInterval: 1
+		RevealDelay: 30
+		DisplayTimerRelationships: None
+		RequiresCondition: gpsactivated
+		StartFullyCharged: True
+		RequiresActiveRadar: True
+	ProduceActorPower@powergps:
+		Name: GPS Satellite
+		Description: Reveals map terrain and provides tactical\ninformation.
+		Icon: gps
+		PauseOnCondition: disabled
+		Actors: gpsactivenoise
+		Type: GPSPower
+		ChargeInterval: 4500
+		OrderName: GPSSpawner
+		SupportPowerPaletteOrder: 20
+		LaunchSpeechNotification:
+		IncomingSpeechNotification:
+		DisplayTimerRelationships: None
+		EndChargeSpeechNotification: SatelliteReady
+		RequiresCondition: !gpsactivated
+	ProduceActorPower@gpsactivesign:
+		Name: GPS Active Timer
+		Description: Displays the amount of time the satellite is still active.
+		Icon: gpsactive
+		Actors: e1
+		Type: Infantry
+		ChargeInterval: 1501
+		SupportPowerPaletteOrder: 20
+		DisplayTimerRelationships: Ally, Neutral, Enemy
+		RequiresCondition: gpsactivated
+	GrantConditionOnPrerequisite@gpsactivation:
+		Prerequisites: gpsactiveprereq
+		Condition: gpsactivated
+	ProvidesPrerequisite@uplink:
+		Prerequisite: uplink
+	Exit@1:
+		SpawnOffset: -704,768,0
+		ExitCell: -1,2
+	Production@GPSPower:
+		Produces: GPSPower
+	InfiltrateForSupportPower:
+		Proxy: powerproxy.sonarpulse
+		Types: SpyInfiltrate
+
+gpsactivenoise:
+	Interactable:
+	EditorOnlyTooltip:
+		Name: (GPS Active Noise Dummy)
+	AlwaysVisible:
+	Aircraft:
+		Repulsable: False
+	BodyOrientation:
+		QuantizedFacings: 1
+	WithSpriteBody:
+	RenderSpritesEditorOnly:
+		Image: camera
+	MapEditorData:
+		Categories: System
+	ProvidesPrerequisite@gap:
+		Prerequisite: gpsactiveprereq
+	ActorLostNotification:
+		Notification: SatelliteInitialized
+		NotifyAll: True
+	Health:
+		HP: 1
+	HitShape:
+	ChangesHealth:
+		Step: -1
+		StartIfBelow: 101
+		Delay: 1
+	SpawnActorOnDeath:
+		Actor: powergps
+		SpawnAfterDefeat: False
+	KillsSelf:
+	Buildable:
+		Queue: Infantry
+		Prerequisites: ~disabled
+	Tooltip:
+		Name: "Actor to play GPS noises"
+
+powergps:
+	Interactable:
+	EditorOnlyTooltip:
+		Name: (GPS Power Dummy)
+	AlwaysVisible:
+	Aircraft:
+		Repulsable: False
+	BodyOrientation:
+		QuantizedFacings: 1
+	WithSpriteBody:
+	RenderSpritesEditorOnly:
+		Image: camera
+	MapEditorData:
+		Categories: System
+	ProvidesPrerequisite@gap:
+		Prerequisite: gpsactiveprereq
+	ActorLostNotification:
+		Notification: SatelliteTerminated
+		NotifyAll: True
+	VoiceAnnouncement:
+		RequiresCondition: uplinkexists
+		Voice: Build
+	DeathSounds:
+		Voice: Die
+	Voiced:
+		VoiceSet: GPSVoice
+	Health:
+		HP: 1499
+	HitShape:
+	ChangesHealth:
+		Step: -1
+		StartIfBelow: 101
+		Delay: 1
+	GrantConditionOnPrerequisite@satelliteexists:
+		Prerequisites: uplink
+		Condition: uplinkexists
+	KillsSelf:
+		RequiresCondition: !uplinkexists
+
+MSLO:
+	NukePower:
+		ChargeInterval: 10500
+	Power:
+		Amount: -200
+
+SS:
+	Valued:
+		Cost: 750
+	Armor:
+		Type: Steel
+	Mobile:
+		TurnSpeed: 24
+		Speed: 85
+	Targetable:
+		TargetTypes: WaterActor, Ship, Submarine, Repair
+		RequiresCondition: !underwater
+	Targetable@UNDERWATER:
+		TargetTypes: WaterActor, Ship, Submarine, Repair
+		RequiresCondition: underwater
+	Cloak:
+		CloakDelay: 20
+		UncloakOn: Attack, Unload, Dock, Damage, Heal
+	DetectCloaked:
+		Range: 4c0
+	AttackTurreted:
+	Turreted:
+		TurnSpeed: 512
+	-AttackFrontal:
+
+MSUB:
+	Buildable:
+		Prerequisites: ~spen, dome, ~techlevel.high
+	Armor:
+		Type: Steel
+	Mobile:
+		TurnSpeed: 16
+	Targetable:
+		TargetTypes: WaterActor, Ship, Submarine, Repair
+		RequiresCondition: !underwater
+	Targetable@UNDERWATER:
+		TargetTypes: WaterActor, Ship, Submarine, Repair
+		RequiresCondition: underwater
+	Cloak:
+		CloakDelay: 20
+		UncloakOn: Attack, Unload, Dock, Damage, Heal
+	DetectCloaked:
+		Range: 7c0
+
+DD:
+	Armor:
+		Type: Steel
+	Mobile:
+		TurnSpeed: 24
+	RevealsShroud@GAPGEN:
+		Range: 4c0
+	Armament@SECONDARY:
+		Weapon: DDDepthCharge
+	DetectCloaked:
+		Range: 3c0
+
+CA:
+	Armor:
+		Type: Steel
+
+LST:
+	Armor:
+		Type: Steel
+	Cargo:
+		Types: Infantry, Vehicle
+		MaxWeight: 10
+
+PT:
+	Armor:
+		Type: Steel
+	Mobile:
+		TurnSpeed: 24
+		Speed: 128
+
+SPEN:
+	Valued:
+		Cost: 600
+	Health:
+		HP: 75000
+	DetectCloaked:
+		Range: 6c0
+	InfiltrateForSupportPower:
+		Proxy: powerproxy.sonarpulse
+		Types: SpyInfiltrate, SPY.England.Infiltrate
+	Targetable:
+		TargetTypes: WaterActor, Structure, C4, DetonateAttack, SPY.England.Infiltrate, SpyInfiltrate
+
+SYRD:
+	Valued:
+		Cost: 600
+	Health:
+		HP: 75000
+	DetectCloaked:
+		Range: 6c0
+	InfiltrateForSupportPower:
+		Proxy: powerproxy.sonarpulse
+		Types: SpyInfiltrate, SPY.England.Infiltrate
+	Targetable:
+		TargetTypes: WaterActor, Structure, C4, DetonateAttack, SPY.England.Infiltrate, SpyInfiltrate
+
+ships.upgraded:
+	AlwaysVisible:
+	ProvidesPrerequisite:
+
+SYRF:
+	Valued:
+		Cost: 60
+
+SPEF:
+	Valued:
+		Cost: 60
+
+camera.spyplane:
+	Inherits: CAMERA
+	DetectCloaked:
+		DetectionTypes: Underwater
+		Range: 10c0
+
+powerproxy.sonarpulse:
+	AlwaysVisible:
+	SpawnActorPower:
+		ChargeInterval: 3250
+
+SONAR:
+	Inherits: camera.spyplane
+	RevealsShroud:
+		Range: 10c0
+		Type: CenterPosition
+	DetectCloaked:
+		DetectionTypes: Underwater
+		Range: 10c0
+
+^ArmedCivilian:
+	Inherits@AUTOTARGET: ^AutoTargetGroundAssaultMove
+	Armament:
+		Weapon: Pistol
+	Armament@GARRISONED:
+		Name: garrisoned
+		Weapon: Pistol
+	AttackFrontal:
+		FacingTolerance: 0
+	WithInfantryBody:
+
+1TNK:
+	Mobile:
+		Speed: 103
+
+HARV:
+	Harvester:
+		SearchFromProcRadius: 9
+
+TTNK:
+	Mobile:
+		TurnSpeed: 35
+	-AttackTurreted:
+	-Turreted:
+	AttackFrontal:
+		FacingTolerance: 0
+	RevealsShroud:
+		MinRange: 5c0
+	RevealsShroud@GAPGEN:
+		Range: 5c0
+
+4TNK:
+	Mobile:
+		Speed: 50
+
+SPY.England:
+	Valued:
+		Cost: 500
+	Infiltrates:
+		Types: SPY.England.Infiltrate, SpyInfiltrate
+
+WEAP:
+	InfiltrateForSupportPower:
+		Types: SPY.England.Infiltrate
+	Targetable:
+		TargetTypes: GroundActor, C4, DetonateAttack, Structure, SPY.England.Infiltrate
+
+HPAD:
+	InfiltrateForSupportPower:
+		Types: SPY.England.Infiltrate
+	Targetable:
+		TargetTypes: GroundActor, C4, DetonateAttack, Structure, SPY.England.Infiltrate
+
+AFLD.Ukraine:
+	InfiltrateForSupportPower:
+		Types: SPY.England.Infiltrate
+	Targetable:
+		TargetTypes: GroundActor, C4, DetonateAttack, Structure, SPY.England.Infiltrate
+
+BARR:
+	InfiltrateForSupportPower:
+		Types: SPY.England.Infiltrate
+	Targetable:
+		TargetTypes: GroundActor, C4, DetonateAttack, Structure, SPY.England.Infiltrate
+
+TENT:
+	InfiltrateForSupportPower:
+		Types: SPY.England.Infiltrate
+	Targetable:
+		TargetTypes: GroundActor, C4, DetonateAttack, Structure, SPY.England.Infiltrate
+
+SILO:
+	GivesBuildableArea:
+		AreaTypes: building, fake
